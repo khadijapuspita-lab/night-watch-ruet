@@ -20,3 +20,7 @@ FastAPI-based real-time transaction risk and fraud decisioning service built for
 ## Environment Variables
 - `GEMINI_API_KEY` - Google Gemini API key.
 - `LLM_MODEL` - Primary Gemini model (`gemini-2.5-flash`).
+
+## Running Locally
+- Install: `pip install -r requirements.txt`
+- Start: `uvicorn app.main:app --host 0.0.0.0 --port 8000 --workers 1`
