@@ -24,3 +24,7 @@ FastAPI-based real-time transaction risk and fraud decisioning service built for
 ## Running Locally
 - Install: `pip install -r requirements.txt`
 - Start: `uvicorn app.main:app --host 0.0.0.0 --port 8000 --workers 1`
+
+## Verification
+- Unit tests: `pytest -v`
+- Replay trace: `python replay.py Night_Watch_Night_0.json <BASE_URL>`
