@@ -16,3 +16,7 @@ FastAPI-based real-time transaction risk and fraud decisioning service built for
 ## API Endpoints
 - `GET /health` - Service health probe.
 - `POST /decide` - Real-time session and transaction decision endpoint.
+
+## Environment Variables
+- `GEMINI_API_KEY` - Google Gemini API key.
+- `LLM_MODEL` - Primary Gemini model (`gemini-2.5-flash`).
