@@ -12,3 +12,7 @@ FastAPI-based real-time transaction risk and fraud decisioning service built for
 - **LLM API & Models:** Google Gemini API (`google-genai` SDK) with `gemini-2.5-flash` (plus `gemini-3.5-flash-lite` and `gemini-2.5-flash-lite` fallback support).
 - **Libraries & Frameworks:** Python 3.12, FastAPI (`0.115.6`), Uvicorn (`0.32.1`), HTTPX (`0.28.1`), Pytest (`8.3.4`), and `google-genai`.
 - **Hosting & Developer Tools:** Render (cloud deployment), Docker, Git, and GitHub.
+
+## API Endpoints
+- `GET /health` - Service health probe.
+- `POST /decide` - Real-time session and transaction decision endpoint.
